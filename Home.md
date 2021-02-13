@@ -1,1 +1,7 @@
-Wiki general de proyectos Web CEEINF
+Wiki general de proyectos CEEINF
+
+
+# Web CEEINF
+
+* Roadmap del programa.
+* Proyectos.
