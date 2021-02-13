@@ -1,7 +1,7 @@
 ## Q1 2021
 
 
-* [Interfaz Social](https://github.com/orgs/CEEINF-UTFSM/projects/3#card-54842591)
+* [Interfaz Social](https://github.com/orgs/CEEINF-UTFSM/projects/8)
 * Lanzamiento WEB CEEINF en su versión temprana.
 * Polls, eVoting
 
