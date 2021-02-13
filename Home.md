@@ -1,7 +1,4 @@
 Wiki general de proyectos CEEINF
 
 
-# Web CEEINF
-
-* Roadmap del programa.
-* Proyectos.
+* [Documentación Web CEEINF](https://github.com/CEEINF-UTFSM/General/wiki/Roadmap-CEEINF-Web)
