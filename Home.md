@@ -1,4 +1,4 @@
 Wiki general de proyectos CEEINF
 
 
-* [Documentación Web CEEINF](https://github.com/CEEINF-UTFSM/General/wiki/Roadmap-CEEINF-Web)
+* [Documentación Web CEEINF](https://github.com/CEEINF-UTFSM/General/wiki/Web-CEEINF)
